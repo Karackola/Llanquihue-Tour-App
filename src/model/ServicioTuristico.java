@@ -39,10 +39,16 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
+    // Metodo base para aplicar polimorfismo
+    public void mostrarInformacion()  {
+        System.out.print("Nombre: " + nombre
+            + " | Duración: " + duracionHoras + " horas");
+    }
+    
     @Override
     public String toString() {
-        return "ServicioTuristico: " 
-            + "\nNombre: " + nombre 
-            + "\nDuracion Horas: " + duracionHoras;
+        return "ServicioTuristico:"
+                + "\nNombre: " + nombre
+                + "\nDuracion Horas: " + duracionHoras;
     }
 }

@@ -33,7 +33,13 @@ public class PaseoLacustre extends ServicioTuristico{
     public void setTipoEmbarcacion(String tipoEmbarcacion) {
         this.tipoEmbarcacion = tipoEmbarcacion;
     }
-
+    @Override
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
+        
+        System.out.println(" | Tipo: Paseo Lacustre | Tipo de Embarcación: "
+                + tipoEmbarcacion);
+    }
     @Override
     public String toString() {
         return super.toString()

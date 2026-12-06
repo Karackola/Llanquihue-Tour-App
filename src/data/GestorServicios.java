@@ -4,6 +4,8 @@
  */
 package data;
 
+import java.util.ArrayList;
+import java.util.List;
 import model.RutaGastronomica;
 import model.PaseoLacustre;
 import model.ExcursionCultural;
@@ -24,17 +26,17 @@ public class GestorServicios {
      * @return arreglo de servicios turisticos 
      */
     
-    public ServicioTuristico[] crearServicios() {
-        ServicioTuristico[] servicios = new ServicioTuristico[6];
+    public List<ServicioTuristico> crearServicios() {
+        List<ServicioTuristico> servicios = new ArrayList<>();
         
-        servicios[0] = new RutaGastronomica("Sabores de Frutillar", 3.0, 5);
-        servicios[1] = new RutaGastronomica("Sabores de Puerto Varas", 4.0, 7);
+        servicios.add(new RutaGastronomica("Sabores de Frutillar", 3.0, 5));
+        servicios.add(new RutaGastronomica("Sabores de Puerto Varas", 4.0, 7));
         
-        servicios[2] = new PaseoLacustre("Navegacion Llanquihue", 2.5, "Catamarán");
-        servicios[3] = new PaseoLacustre("Paseo por Todos los Santos", 3.0, "Lancha");
+        servicios.add(new PaseoLacustre("Navegacion Llanquihue", 2.5, "Catamarán"));
+        servicios.add(new PaseoLacustre("Paseo por Todos los Santos", 3.0, "Lancha"));
         
-        servicios[4] = new ExcursionCultural("Historia de Frutillar", 2.0, "Museo Colonial Alemán");
-        servicios[5] = new ExcursionCultural("Patrimonio de Puerto Varas", 1.5, "Iglesia del Sagrado Corazón");
+        servicios.add(new ExcursionCultural("Historia de Frutillar", 2.0, "Museo Colonial Alemán"));
+        servicios.add(new ExcursionCultural("Patrimonio de Puerto Varas", 1.5, "Iglesia del Sagrado Corazón"));
         
         return servicios;
         

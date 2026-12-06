@@ -6,7 +6,7 @@ package model;
 
 /**
  * Representa una excursion cultural asociada
- * a un lugar hostorico. 
+ * a un lugar historico. 
  *
  * @author macbook
  */
@@ -33,7 +33,15 @@ public class ExcursionCultural extends ServicioTuristico{
     public void setLugarHistorico(String lugarHistorico) {
         this.lugarHistorico = lugarHistorico;
     }
-
+    
+    @Override
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
+        
+            System.out.println(" | Tipo: Excursion Cultural | Lugar Historico: "
+                + lugarHistorico);
+}        
+    
     @Override
     public String toString() {
         return super.toString()

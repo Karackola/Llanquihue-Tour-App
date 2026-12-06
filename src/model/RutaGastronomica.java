@@ -33,7 +33,16 @@ public class RutaGastronomica extends ServicioTuristico{
     public void setNumeroDeParadas(int numeroDeParadas) {
         this.numeroDeParadas = numeroDeParadas;
     }
-
+    // Metodo sobreescrito para aplicar polimorfismo
+    
+    @Override
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
+        
+        System.out.println(" | Tipo: Ruta Gastronómica | Paradas de degustación: "
+            + numeroDeParadas);
+    }
+    
     @Override
     public String toString() {
         return super.toString() 

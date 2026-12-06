@@ -64,10 +64,10 @@ public class Main{
         System.out.println("\n--- SERVICIOS TURISTICOS DISPONIBLES ---");
         
         GestorServicios gestorServicios = new GestorServicios();
-        ServicioTuristico[] servicios = gestorServicios.crearServicios();
+        List<ServicioTuristico> servicios = gestorServicios.crearServicios();
         
         for (ServicioTuristico servicio : servicios) {
-            System.out.println(servicio.toString());
+            servicio.mostrarInformacion();
             System.out.println("-----------------------------");
         }
         
